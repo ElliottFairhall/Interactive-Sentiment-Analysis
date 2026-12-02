@@ -1,6 +1,6 @@
 # Text sentiment analyser - Architecture and design rationale
 
-*Last updated: 2026-11-07 · commit 8a9bd36d4*
+*Last updated: 2026-12-02 · commit c2f7a6232*
 
 ## 1. Purpose and scope
 
@@ -22,25 +22,9 @@ history records the assistant as a co-author on the commit that rebuilt the page
 
 ## 3. Architecture at a glance
 
-```mermaid
-graph LR
-    visitor["Visitor - web browser"]
-    app["app.py - Streamlit script"]
-    layout["utils/layout.py - Streamlit page sections"]
-    analytics["utils/analytics.py - VADER, TextBlob, spaCy, NLTK"]
-    plots["utils/plots.py - Plotly figures"]
-    models["Language resources - spaCy en_core_web_sm and NLTK stop words"]
-    theme[".streamlit/config.toml and styles/main.css - Streamlit theme and CSS"]
+![Architecture at a glance diagram](diagrams/architecture-at-a-glance.png)
 
-    visitor -->|types or uploads text| layout
-    layout -->|returns text and engine to| app
-    app -->|asks for scores from| analytics
-    analytics -->|loads lazily| models
-    app -->|passes scores to| plots
-    plots -->|returns figures to| layout
-    layout -->|renders page for| visitor
-    theme -->|styles| layout
-```
+Diagram source: [architecture-at-a-glance.drawio](diagrams/architecture-at-a-glance.drawio)
 
 - Nothing is stored: text, scores and figures exist only for the current session.
 - Language resources load on first use, not at import.
