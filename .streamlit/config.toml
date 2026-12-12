@@ -26,7 +26,6 @@ borderColor = "#27364E"
 
 [server]
 headless = true
-port = 8502
 enableCORS = false
 enableXsrfProtection = false
 maxUploadSize = 1
