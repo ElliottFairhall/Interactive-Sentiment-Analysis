@@ -43,4 +43,4 @@ releases carry known security advisories.
 Both methods score words from a dictionary, so they miss sarcasm and context. The spaCy English model is installed from
 `requirements.txt`; it loads on first use rather than when the app starts.
 
-Part of [Data Flakes](https://www.data-flakes.dev/).
+Part of [Data Flakes](https://www.data-flakes.dev/). See the other [projects](https://www.data-flakes.dev/projects/).
