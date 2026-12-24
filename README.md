@@ -4,7 +4,7 @@
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://elliottfairhall-interactive-sentiment-analysis-main-62u54w.streamlit.app/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](LICENSE)
 
 Paste text or upload a .txt file and see how positive or negative it reads, sentence by sentence, with two methods side
 by side. Built with Streamlit, TextBlob, VADER, spaCy and Plotly.
@@ -44,3 +44,11 @@ Both methods score words from a dictionary, so they miss sarcasm and context. Th
 `requirements.txt`; it loads on first use rather than when the app starts.
 
 Part of [Data Flakes](https://www.data-flakes.dev/). See the other [projects](https://www.data-flakes.dev/projects/).
+
+______________________________________________________________________
+
+## Licence
+
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may use, copy and change the code for personal,
+educational and research purposes and for other noncommercial uses. Commercial use is not permitted. This is a
+source-available licence, not an open source one.
